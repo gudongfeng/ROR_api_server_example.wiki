@@ -6,5 +6,5 @@ ROR API Server Example
 
 [[Helper]]
 ===
-- [HTTP Code](https://github.com/frankgu/ROR_api_server_example/wiki/HTTP-Code)
+- [HTTP Code](HTTP-Code)
 - [APIPIE](APIPIE)
