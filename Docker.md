@@ -1,0 +1,13 @@
+- Start the server
+  - `docker-compose up web`
+- Run the rspec test
+  - `docker-compose run test`
+- Run the generate the apipie test
+  - `docker-compose run apipie_test`
+- Create the database
+  - `docker-compose run web rails db:create`
+- Migrate the database
+  - `docker-compose run web rails db:migrate`
+- Point the docker cli to docker virutal machine
+  - `eval $(docker-machine env talkwithsam)`
+
