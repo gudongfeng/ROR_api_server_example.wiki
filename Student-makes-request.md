@@ -24,7 +24,9 @@ This page shows how student makes an appointment request to tutor.
    ```Javascript
    ...
    const ws = new WebSocket("ws://localhost:3000/cable?type=student", options);
+   ...
    // subscribe the student channel first
+   ...
    var request = {"command":"message",
                   "identifier":"{\"channel\":\"StudentChannel\"}",
                   "data":"{\"action\":\"request\",\"plan_id\":1}"};
@@ -36,7 +38,9 @@ This page shows how student makes an appointment request to tutor.
 
    ```Javascript
    const ws = new WebSocket("ws://localhost:3000/cable?type=student", options);
+   ...
    // subscribe the student channel first
+   ...
    ws.onmessage = function(e) {
      var res = JSON.parse(e.data);
      if (res.identifier && res.message) {
