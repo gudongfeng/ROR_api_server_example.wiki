@@ -7,8 +7,11 @@
    - `docker-compose run web rails db:migrate`
 
 ## Start the server in daemon
-- `docker-compose up -d`
+1. `cd` inside your project folder `./ROR_api_server_example`
+2. Start the server `docker-compose up -d`
 
 ## Shutdown the server
-- `docker-compose down`
+1. `cd` inside your project folder `./ROR_api_server_example`
+2. Stop the server `docker-compose down`
+
 
