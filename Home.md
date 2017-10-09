@@ -28,4 +28,8 @@ After that, student need to pay for this appointment and both student and tutor 
    - STUDENT: (OPTION) Renew the call
    - SYSTEM: Terminate the conference room
 
+# Deploy the project on your own server
+1. Make sure that you install the [docker](https://www.docker.com/) and [docker-compose](https://docs.docker.com/compose/)
+2. Follow the step in [Docker](Docker) wiki page
+
 (To be continued)
