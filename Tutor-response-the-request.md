@@ -43,3 +43,4 @@ var accept = {"command":"message",
               "data":"{\"action\":\"response\", \"response\":\"accept\", \"message\":{\"student_id\":1,\"plan_id\":1}}"};
 ws.send(JSON.stringify(accept));
 ```
+> Note: change the `accept` to `decline` to decline the request
