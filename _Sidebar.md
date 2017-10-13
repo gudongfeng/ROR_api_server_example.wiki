@@ -6,7 +6,7 @@ ROR API Server Example
 - [Student makes request](Student-makes-request)
 - [Tutor response](Tutor-response-the-request)
 
-[[Development helper]]
+[Development helper](helper)
 ===
 - [HTTP Code](HTTP-Code)
 - [APIPIE](APIPIE)
