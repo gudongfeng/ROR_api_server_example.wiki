@@ -1,0 +1,44 @@
+This page demonstrates the main function of this project.
+
+## Setup
+1. Start the server `rails s`
+2. Start the sidekiq `sidekiq`
+
+## Main process
+1. Tutor goes online and subscribes to tutor channel, ready to answer the student request.
+
+   ```Bash
+   # Open a terminal, keep the terminal running
+   # Inside `./app/cable_client` folder
+   ...$ node appointment.js a 
+   ...> ? accept or decline? .. DEBUG: Subscribe to the Tutor channel
+   ```
+
+2. Student subscribes to student channel and makes a request.
+
+   ```Bash
+   # Open a new tab, keep the terminal running
+   # Inside `./app/cable_client` folder
+   ...$ node appointment.js r
+   ...> ? Enter plan id (1, 2 or 3) .. DEBUG: Subscribe to the Student channel
+   ...> ? Enter plan id (1, 2 or 3) .. 1
+   ...> DEBUG: Send appointment request
+   ```
+
+3. Both terminals will receive the following message.
+
+   ```Bash
+   ...> DEBUG: {"type":"notification","message":"conference room will start in 30 seconds"}
+   ```
+
+4. After 30 seconds, both terminals will receive the token and room name for video conference.
+
+   ```Bash
+   ...> DEBUG: {"type":"join_conference","message":{"token":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImN0eSI6InR3aWxpby1mcGE7dj0xIn0.eyJqdGkiOiJTSzBkNDNmYWIyMGY3ZjRjNDJlNjAxYWNlOGJmMjQwNzZjLTE1MDgwMjgyODkiLCJncmFudHMiOnsiaWRlbnRpdHkiOiJkYzVmMDQ4OWJkZjhlNmYzZWU0NjQyZGIzY2UxN2RkZTE1MDQwMzg4N2E0MzE1MTQwZjI0OWIzMjkyZDVkNWIyZDg0NjExZDNiZjQ2MTAxY2FiMDMzYTk4ZDcyODlkZTUzODBlY2VhOWMyNTlkYzAyOGRhMDk1YWRjYjFkMjkyOSIsInZpZGVvIjp7InJvb20iOiJvYXVtZ2lubnRxaHF2YWV5YnVhcW5sbXd4eGFxdnhjc2N0d2ZnemVsYWtjZHFnam1pcCJ9fSwiaXNzIjoiU0swZDQzZmFiMjBmN2Y0YzQyZTYwMWFjZThiZjI0MDc2YyIsIm5iZiI6MTUwODAyODI4OSwiZXhwIjoxNTA4MDMxODg5LCJzdWIiOiJBQzk2NGRjZGM3MDFjYzA5ZGIxYTg1MDQxZDY1ZmI4MGIyIn0.QOluP8zpf51daGhtwiIe8QpuRpLIrMQjIqyh98tREgg","room_name":"oaumginntqhqvaeybuaqnlmwxxaqvxcsctwfgzelakcdqgjmip"}}
+   ```
+5. Use the `token` and `room name` information to join the video conference room
+
+  - Inside `./app/cable_client/join_room` folder
+  - Input the `room_name` and `token` then click `join room` button
+  - Wait for the connection to the video conference room
+  - 
