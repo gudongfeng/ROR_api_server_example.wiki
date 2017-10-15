@@ -3,7 +3,7 @@ ROR API Server Example
 
 [[Home]]
 ===
-- [Main function Demo](Student-makes-request)
+- [Main function Demo](Main-function-Demo)
 
 [Development helper](helper)
 ===
