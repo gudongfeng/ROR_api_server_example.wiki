@@ -3,6 +3,8 @@ This page demonstrates the main function of this project.
 ## Setup
 1. Start the server `rails s`
 2. Start the sidekiq `sidekiq`
+3. Acquire student [token](https://github.com/frankgu/ROR_api_server_example/blob/master/app/cable_client/appointment.js#L78) by [API](http://talk.gdf.name:3000/api_doc/root/authentication/authenticate_student.en.html)
+4. Acquire tutor [token](https://github.com/frankgu/ROR_api_server_example/blob/master/app/cable_client/appointment.js#L91) by [API](http://talk.gdf.name:3000/api_doc/root/authentication/authenticate_tutor.en.html)
 
 ## Main process
 1. Tutor goes online and subscribes to tutor channel, ready to answer the student request.
