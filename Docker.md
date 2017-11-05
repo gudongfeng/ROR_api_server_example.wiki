@@ -14,4 +14,8 @@
 1. `cd` inside your project folder `./ROR_api_server_example`
 2. Stop the server `docker-compose down`
 
+## Restart the server
+1. `cd` inside your project folder `./ROR_api_server_example`
+2. `docker-compose restart` (This will apply all the changes you have make to the project)
+
 
